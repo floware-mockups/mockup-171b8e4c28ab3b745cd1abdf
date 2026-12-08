@@ -1,0 +1,189 @@
+{
+  "title": "Presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte nel laboratorio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "registro-presenze",
+      "title": "Registro presenze",
+      "description": "Riepilogo delle sessioni recenti del laboratorio didattico.",
+      "metrics": [
+        {
+          "label": "Sessioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenze",
+          "value": "8"
+        },
+        {
+          "label": "Attività diverse",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Esperimenti con ombre e luce"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "09:05",
+          "10:30",
+          "Esperimenti con ombre e luce"
+        ],
+        [
+          "13/05/2025",
+          "Nubi",
+          "14:00",
+          "15:30",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "13/05/2025",
+          "Rivo",
+          "14:10",
+          "15:30",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "14/05/2025",
+          "Timo",
+          "09:00",
+          "10:30",
+          "Osservazione di semi"
+        ],
+        [
+          "14/05/2025",
+          "Lumo",
+          "09:05",
+          "10:30",
+          "Osservazione di semi"
+        ],
+        [
+          "15/05/2025",
+          "Vela",
+          "14:00",
+          "15:30",
+          "Mappe di suoni del cortile"
+        ],
+        [
+          "15/05/2025",
+          "Nubi",
+          "14:05",
+          "15:30",
+          "Mappe di suoni del cortile"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita-laboratorio",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività registrate nelle sessioni del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni",
+          "value": "6"
+        },
+        {
+          "label": "Partecipanti coinvolti",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Attività",
+        "Data",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Esperimenti con ombre e luce",
+          "12/05/2025",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Costruzione di piccoli ponti",
+          "13/05/2025",
+          "Rivo",
+          "80 min",
+          "Completata"
+        ],
+        [
+          "Osservazione di semi",
+          "14/05/2025",
+          "Timo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Mappe di suoni del cortile",
+          "15/05/2025",
+          "Nubi",
+          "85 min",
+          "Completata"
+        ],
+        [
+          "Disegno di forme naturali",
+          "16/05/2025",
+          "Vela",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Percorsi con materiali riusati",
+          "16/05/2025",
+          "Rivo",
+          "75 min",
+          "Completata"
+        ],
+        [
+          "Disegno di forme naturali",
+          "16/05/2025",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Percorsi con materiali riusati",
+          "16/05/2025",
+          "Timo",
+          "80 min",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Attività",
+        "Data",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ]
+    }
+  ]
+}
